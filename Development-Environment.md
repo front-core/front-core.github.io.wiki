@@ -1,0 +1,62 @@
+# 開発環境
+
+開発環境の構築手順や使い方について記載します。
+
+## 実行環境・ツールの準備
+
+サイトの基盤フレームワークとして [Octopress](http://octopress.org/) を使っています。
+
+Octopress を動かすためには、まず [Ruby](https://www.ruby-lang.org/) および [Bundler](http://bundler.io/) がインストールされている必要があります。
+
+### Ruby
+
+Octopress で必要な Ruby バージョンは 1.9.3 以上であれば問題ありません。
+（参照：http://octopress.org/docs/setup/）
+
+これから Ruby をインストールする場合は [rbenv](https://github.com/sstephenson/rbenv) でインストールすることを推奨します。
+
+1. rbenv をインストール (手順：https://github.com/sstephenson/rbenv#installation)
+2. rbenv で使われる ruby-build プラグインをインストール (手順：https://github.com/sstephenson/ruby-build#readme)
+3. rbenv で Ruby をインストール！
+
+```sh
+$ rbenv install -l # インストールできる Ruby のバージョン確認
+$ rbenv install <ruby version> # インストールしたい Ruby バージョンを指定してインストール
+$ rbenv rehash # Ruby 関連のインストール後は必ずリハッシュ！
+```
+
+### Bundler
+
+Bundler は Gem のバージョン管理ツールです。後の手順で Octopress で必要な Gem モジュールを一括で自動インストールできます。
+
+```sh
+$ gem install bundler
+$ rbenv rehash # Ruby 関連のインストールなのでハッシュ！
+```
+
+## ローカル開発環境の構築
+
+まずは本リポジトリをクローンします。
+
+```sh
+$ git clone git@github.com:front-core/front-core.github.io.git
+$ cd front-core.github.io.git
+```
+Bundle より 必要な Gem モジュールをインストールします。
+
+```sh
+$ bundle install
+```
+
+## ローカル開発環境の使い方
+
+Octopress には以下の Rake コマンドが用意されています。
+
+```sh
+$ rake generate   # 本番デプロイ用のブログ記事とページ生成
+$ rake watch      # ソースフォルダーを監視して、変更があったら自動で上記 Generate を実行
+$ rake preview    # Watch と同時に、プレビュー用サーバーを立ち上げる (http://localhost:4000)
+```
+
+新しいブログ記事やページを書いたり、その他サイトの機能開発を行う際には `rake preview` でプレビュー用サーバーを立ててからソースコードを編集してください。
+
