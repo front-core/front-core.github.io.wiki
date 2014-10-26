@@ -48,6 +48,12 @@ Bundle より 必要な Gem モジュールをインストールします。
 $ bundle install
 ```
 
+最後に、デプロイ用の設定を行います。下記コマンドを実行した後、プロンプトに `Repository url:` が表示されたら  `git@github.com:front-core/front-core.github.io.git` を入力して Enter キーを押してください。
+
+```sh
+$ rake setup_github_pages
+```
+
 ## ローカル開発環境の使い方
 
 Octopress には以下の Rake コマンドが用意されています。
