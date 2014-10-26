@@ -1,7 +1,7 @@
 # 目次
 
 * [ホーム](Home)
-* [開発環境の構築](Development-Environment)
+* [開発環境](Development-Environment)
 * [運用ルール](Operational-Rules)
 * ブログ記事・ページの作成
  * [新しいブログ記事を作る](Creating-Post)
