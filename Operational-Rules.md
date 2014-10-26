@@ -17,9 +17,15 @@
 
 新しいブログ記事やページの作成・開発を行う際には、以下の命名ルールに従って `source` ブランチから新しいブランチを作成します。
 
- * `post/<タイトル>` - 新しいブログ記事を追加したり、編集する（例：`post/hello-world`）
- * `page/<タイトル>` - 新しいページを追加したり、編集する（例：`page/about-us`）
- * `develop/<トピック名>` - 何かサイト全般の開発を行なう時（例：`develop/awesome-new-theme`）
+ * `post/<タイトル>` - ブログ記事を追加したり、編集する（例：`post/hello-world`）
+ * `page/<タイトル>` - ページを追加したり、編集する（例：`page/about-us`）
+ * `develop/<トピック>` - サイトの開発・補修を行なう時（例：`develop/new-theme`）
+
+特に翻訳記事の場合は、リソース原が分かり易いように以下の命名ルールに従ってください。
+```
+post/<リソース原>/<タイトル>
+```
+例：`post/html5-weekly-issue-160/building-single-page-apps-using-web-components`
 
 ## プルリクエスト
 
