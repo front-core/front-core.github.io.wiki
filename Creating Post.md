@@ -25,6 +25,8 @@ $ git checkout -b post/<タイトル> # 例 git checkout -b post/hello-world
 
 **参照：**[Blogging Basics - Octopress](http://octopress.org/docs/blogging/)
 
+### 新しい記事ファイルを生成
+
 `rake new_post` コマンドを実行して、新しい記事のタイトルを入力します。
 
 ```sh
@@ -32,7 +34,11 @@ $ rake new_post
 Enter a title for your post: <タイトル> # 例 Hello World !
 ```
 
-`source/_posts/` 配下に `yyyy-mm-dd-<タイトル>.markdown` ファイルが生成されます。生成されたファイルには以下の内容がデフォルトで入力されています。
+`source/_posts/` 配下に `yyyy-mm-dd-<タイトル>.markdown` ファイルが生成されます。
+
+### Front Matter 設定（記事の属性）
+
+生成されたファイルには以下の内容がデフォルトで入力されています。
 
 ```sh
 ---
@@ -44,7 +50,7 @@ categories:
 ---
 ```
 
-作成者を表記する `author: <名前>` を追加します。
+これに作成者を表記する `author: <名前>` を追加します。
 
 ```sh
 ---
@@ -75,7 +81,14 @@ categories:
 # - Media Queries
 ```
 
-ファイル名が `***.markdown` になっているように、本文は全て Markdown で書けます！
+### 本文を書く
+
+ファイル名が `***.markdown` になっているように、本文は全てマークダウンで書けます！マークダウンパーサーに [RDiscount](https://github.com/davidfstr/rdiscount) が使われているので、基本的なマークダウンのシンタックスはこちら「[Discount Markdown Syntax](http://tedwise.com/markdown/)」を参照してください。
+
+その他、プラグインを利用してソースコードを埋め込んだり、動画を表示する事もできます。詳細は以下のページを参照してください。
+* [Sharing Code Snippets](http://octopress.org/docs/blogging/code/)
+* [Blogging with Plugins](http://octopress.org/docs/blogging/plugins/)
+* [Octopress Plugins - Usage & Examples](http://octopress.org/docs/plugins/)
 
 本文中に `<!-- more -->` コメントを入れると、 `<!-- more -->` 以降はリストなどの記事サマリーでは表示されません。
 
@@ -95,5 +108,4 @@ It's super awesome \m/
 記事が完成したら、[プルリクエスト](https://github.com/front-core/front-core.github.io/pulls)を送ってください。未完成の場合でも前もってレビューが欲しい場合は、プルリクエストのタイトル先頭に「WIP: 」をつけてください。
 
 翻訳記事の場合は WIP で先にプルリクエストを送っておいてください。他のメンバーが同じ記事の翻訳作業を進めてしまう事を防ぎます。
-
 
