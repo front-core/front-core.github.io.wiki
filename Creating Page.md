@@ -25,6 +25,8 @@ $ git checkout -b page/<タイトル> # 例 git checkout -b page/about-us
 
 **参照：**[Blogging Basics - Octopress](http://octopress.org/docs/blogging/)
 
+### 新しいページを生成
+
 `rake new_page` コマンドを実行して、新しいページを生成します。
 
 ```sh
@@ -36,6 +38,8 @@ $ rake new_page
 ```sh
 $ mv source/new-page source/<タイトル> # 例 mv source/news-page source/about-us
 ```
+
+### Front Matter 設定（ページの属性）
 
 生成されたファイルには以下の内容がデフォルトで入力されています。
 
@@ -59,7 +63,9 @@ title: "new-page" # 例 title: "About Us."
 ...
 ```
 
-ブログ記事と同様、本文は全て Markdown で書けます！
+### 本文を書く
+
+[ブログ記事の本文書き方](Creating-Post#%E6%9C%AC%E6%96%87%E3%82%92%E6%9B%B8%E3%81%8F)と同様です。
 
 ## プルリクエストを送る
 
