@@ -103,6 +103,38 @@ It's super awesome \m/
 ...
 ```
 
+### 多言語対応
+
+多言語対応の記事を書く場合は、`yyyy-mm-dd-<タイトル>.<言語コード>.markdown` のように言語コードをファイル名に追加します。
+（今は日本語と英語のみ対応）
+
+```sh
+# 例 hello-wolld を日本語と英語で書く場合
+2014-11-07-hello-world.ja.markdown
+2014-11-07-hello-world.en.markdown
+```
+
+１つの言語で書く場合はファイル名は `yyyy-mm-dd-<タイトル>.markdown` のままで良いですが、記事の属性に `written-language: <言語コード>` を追加してください。
+
+```sh
+...
+author: Shindeok Kang
+written-language: <言語コード> # 例 written-language: ja
+```
+
+`written-language` 属性があれば、選択中の言語と違う言語の記事にはタイトルの後ろにその言語名を表示してくれます。
+
+```sh
+# 例 選択中の言語が日本語の場合
+Meteor 1.0 超入門
+Getting Started with CocoonJS（英語） 
+こんにちは
+
+# 例 選択中の言語が英語の場合
+Meteor 1.0 超入門 (Japanese)
+Getting Started with CocoonJS
+Hello World
+```
 ## プルリクエストを送る
 
 記事が完成したら、[プルリクエスト](https://github.com/front-core/front-core.github.io/pulls)を送ってください。未完成の場合でも前もってレビューが欲しい場合は、プルリクエストのタイトル先頭に「WIP: 」をつけてください。
