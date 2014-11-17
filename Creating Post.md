@@ -135,6 +135,13 @@ Meteor 1.0 超入門 (Japanese)
 Getting Started with CocoonJS
 Hello World
 ```
+
+### カテゴリーページ
+
+新しいカテゴリーを追加した場合は、`source/blog/categories/<カテゴリー>/index.<言語コード>.html` の様にカテゴリーのページを作ってください。
+ 
+カテゴリーの概要や補足、カテゴリー内の記事一覧を表示するために使います。
+
 ## プルリクエストを送る
 
 記事が完成したら、[プルリクエスト](https://github.com/front-core/front-core.github.io/pulls)を送ってください。未完成の場合でも前もってレビューが欲しい場合は、プルリクエストのタイトル先頭に「WIP: 」をつけてください。
