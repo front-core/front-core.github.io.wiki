@@ -39,8 +39,8 @@ post/<リソース原>/<タイトル>
 デプロイは `source` ブランチを最新の状態にしてから下記コマンド実行すると完了です。
 
 ```sh
-$ rake generate
-$ rake deploy
+$ grunt deploy
+$ grunt deploy:force # rejected エラーが発生したら :force オプションを付けてください
 ```
 
 生成されたデプロイ用ファイルが `master` ブランチに自動プッシュされ、[front-core.org](http://front-core.org/) に公開されます。
