@@ -56,13 +56,14 @@ $ rake setup_github_pages
 
 ## ローカル開発環境の使い方
 
-Octopress には以下の Rake コマンドが用意されています。
+記事の作成からデプロイまで、すべて以下の Grunt コマンドで行います。
 
 ```sh
-$ rake generate   # 本番デプロイ用のブログ記事とページ生成
-$ rake watch      # ソースフォルダーを監視して、変更があったら自動で上記 Generate を実行
-$ rake preview    # Watch と同時に、プレビュー用サーバーを立ち上げる (http://localhost:4000)
+$ grunt serve      # Watch と同時にローカル WEB サーバーを立ち上げる (ポート番号デフォルト `9001`)
+$ grunt build      # 本番デプロイ用の静的ページ ＋ その他リソース生成（`public-dist` に出力）
+$ grunt serve:dist # ビルドした物をプレビューするローカル WEB サーバーを立ち上げる (ポート番号デフォルト `9001`)
+$ grunt deploy     # 実際に本番（GitHub Page）にデプロイ配布！
 ```
 
-新しいブログ記事やページを書いたり、その他サイトの機能開発を行う際には `rake preview` でプレビュー用サーバーを立ててからソースコードを編集してください。
+新しいブログ記事やページを書いたり、その他サイトの機能開発を行う際には `grunt serve` でローカル WEB サーバーを立ててからソースコードを編集してください。
 
