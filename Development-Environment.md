@@ -5,13 +5,13 @@
 ## 実行環境・ツールの準備
 
 サイトの基盤フレームワークとして [Octopress](http://octopress.org/) を使っています。
-
 Octopress を動かすためには、まず [Ruby](https://www.ruby-lang.org/) および [Bundler](http://bundler.io/) がインストールされている必要があります。
+
+また、フロント周りのタスク自動化ツールに [Grunt](http://gruntjs.com/) を使っているので [Node.js](http://nodejs.org/) もインストールされている必要があります。
 
 ### Ruby
 
-Octopress で必要な Ruby バージョンは 1.9.3 以上であれば問題ありません。
-（参照：http://octopress.org/docs/setup/）
+インストールされている Ruby が `.ruby-version` に記載されているバージョン以上であれば問題ありません。
 
 これから Ruby をインストールする場合は [rbenv](https://github.com/sstephenson/rbenv) でインストールすることを推奨します。
 
@@ -20,8 +20,8 @@ Octopress で必要な Ruby バージョンは 1.9.3 以上であれば問題あ
 3. rbenv で Ruby をインストール！
 
 ```sh
-$ rbenv install -l # インストールできる Ruby のバージョン確認
-$ rbenv install <ruby version> # インストールしたい Ruby バージョンを指定してインストール
+$ rbenv install # `.ruby-version` に記載されたバージョンの Ruby がインストールされる
+$ rbenv version # インストールされた Ruby バージョンを確認
 $ rbenv rehash # Ruby 関連のインストール後は必ずリハッシュ！
 ```
 
@@ -32,6 +32,22 @@ Bundler は Gem のバージョン管理ツールです。後の手順で Octopr
 ```sh
 $ gem install bundler
 $ rbenv rehash # Ruby 関連のインストールなのでハッシュ！
+```
+
+### Node.js
+
+インストールされている Node.js が `.node-version` に記載されているバージョン以上であれば問題ありません。
+
+これから Node.js をインストールする場合は [ndenv](https://github.com/riywo/ndenv) でインストールすることを推奨します。
+
+1. ndenv をインストール (手順：https://github.com/riywo/ndenv#install)
+2. ndenv で使われる node-build プラグインをインストール (手順：https://github.com/riywo/node-build#install)
+3. ndenv で Node.js をインストール！
+
+```sh
+$ ndenv install # `.node-version` に記載されたバージョンの Node.js がインストールされる
+$ ndenv version # インストールされた Node.js バージョンを確認
+$ ndenv rehash # Node.js 関連のインストール後は必ずリハッシュ！
 ```
 
 ## ローカル開発環境の構築
