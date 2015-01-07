@@ -58,10 +58,25 @@ $ ndenv rehash # Node.js 関連のインストール後は必ずリハッシュ�
 $ git clone git@github.com:front-core/front-core.github.io.git
 $ cd front-core.github.io.git
 ```
-Bundle より 必要な Gem モジュールをインストールします。
+
+Bundler より 必要な Gem モジュールをインストールします。
 
 ```sh
 $ bundle install
+$ rbenv rehash # Rehash
+```
+
+Grunt プラグインなどの Node モジュールをインストールします。
+
+```sh
+$ npm install
+$ ndenv rehash # Rehash
+```
+
+Bower で必要な JS 系のライブラリーをインストールします。
+
+```sh
+$ bower install
 ```
 
 最後に、デプロイ用の設定を行います。下記コマンドを実行した後、プロンプトに `Repository url:` が表示されたら  `git@github.com:front-core/front-core.github.io.git` を入力して Enter キーを押してください。
@@ -83,4 +98,3 @@ $ grunt deploy:force # grunt deploy で rejected エラーが発生した場合�
 ```
 
 新しいブログ記事やページを書いたり、その他サイトの機能開発を行う際には `grunt serve` でローカル WEB サーバーを立ててからソースコードを編集してください。
-
