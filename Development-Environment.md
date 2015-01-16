@@ -11,9 +11,9 @@ Octopress を動かすためには、まず [Ruby](https://www.ruby-lang.org/) �
 
 ### Ruby
 
-インストールされている Ruby が `.ruby-version` に記載されているバージョン以上であれば問題ありません。
+Ruby は `.ruby-version` に記載されているバージョンが必要です。
 
-これから Ruby をインストールする場合は [rbenv](https://github.com/sstephenson/rbenv) でインストールすることを推奨します。
+Ruby バージョン管理ツールは [rbenv](https://github.com/sstephenson/rbenv) を推奨します。
 
 1. rbenv をインストール (手順：https://github.com/sstephenson/rbenv#installation)
 2. rbenv で使われる ruby-build プラグインをインストール (手順：https://github.com/sstephenson/ruby-build#readme)
@@ -36,9 +36,9 @@ $ rbenv rehash # Ruby 関連のインストールなのでハッシュ！
 
 ### Node.js
 
-インストールされている Node.js が `.node-version` に記載されているバージョン以上であれば問題ありません。
+Node.js は `.node-version` に記載されているバージョンが必要です。
 
-これから Node.js をインストールする場合は [ndenv](https://github.com/riywo/ndenv) でインストールすることを推奨します。
+Node.js バージョン管理ツールは [ndenv](https://github.com/riywo/ndenv) を推奨します。
 
 1. ndenv をインストール (手順：https://github.com/riywo/ndenv#install)
 2. ndenv で使われる node-build プラグインをインストール (手順：https://github.com/riywo/node-build#install)
